@@ -81,16 +81,17 @@ Explore the premier open-source task management, Kanban, and GTD repositories. *
 | **[Planka](#7-planka)** | [![GitHub_Stars](https://img.shields.io/github/stars/plankanban/planka?style=social&color=white)](https://github.com/plankanban/planka/stargazers) | AGPL-3.0 | React, Redux, Sails.js, PostgreSQL | Lightweight Docker Compose / Helm |
 | **[Leantime](#8-leantime)** | [![GitHub_Stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers) | GPL-2.0 | PHP, MySQL, JavaScript | Self-Hosted Docker / AWS / Managed |
 | **[Taskbook](#9-taskbook)** | [![GitHub_Stars](https://img.shields.io/github/stars/klaudiosinani/taskbook?style=social&color=white)](https://github.com/klaudiosinani/taskbook/stargazers) | MIT | Node.js, CLI | Zero-dependency local JSON file |
-| **[Taskwarrior](#10-taskwarrior)** | [![GitHub_Stars](https://img.shields.io/github/stars/GothenburgBitFactory/taskwarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/taskwarrior/stargazers) | MIT | C++, Rust (v3+), CLI | Taskserver / sync-server encrypted sync |
-| **[Vikunja](#11-vikunja)** | [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers) | AGPL-3.0 | Go, Vue 3, SQLite / PostgreSQL / MySQL | Native CalDAV, WebSockets, REST API |
-| **[Planify](#12-planify)** | [![GitHub_Stars](https://img.shields.io/github/stars/alainm23/planify?style=social&color=white)](https://github.com/alainm23/planify/stargazers) | GPL-3.0 | Vala, GTK4, Libadwaita | Todoist REST API, Nextcloud, CalDAV |
-| **[Tasks.org](#13-tasksorg)** | [![GitHub_Stars](https://img.shields.io/github/stars/tasks/tasks?style=social&color=white)](https://github.com/tasks/tasks/stargazers) | GPL-3.0 | Kotlin, Android SDK, Room DB | DAVx⁵ (CalDAV), EteSync, Google Tasks |
-| **[Donetick](#14-donetick)** | [![GitHub_Stars](https://img.shields.io/github/stars/donetick/donetick?style=social&color=white)](https://github.com/donetick/donetick/stargazers) | GPL-3.0 | Go, Vue.js, SQLite | Self-Hosted Docker / Home Assistant Add-on |
-| **[Mindwtr](#15-mindwtr)** | [![GitHub_Stars](https://img.shields.io/github/stars/dongdongbh/Mindwtr?style=social&color=white)](https://github.com/dongdongbh/Mindwtr/stargazers) | GPL-3.0 | Swift, SwiftUI, Apple SDKs | iCloud, WebDAV, Dropbox, Local Folder |
-| **[Nextcloud Tasks](#16-nextcloud-tasks)** | [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/tasks?style=social&color=white)](https://github.com/nextcloud/tasks/stargazers) | AGPL-3.0 | PHP, Vue.js, CalDAV standard | Built-in Nextcloud CalDAV backend |
-| **[Mimrai](#17-mimrai)** | [![GitHub_Stars](https://img.shields.io/github/stars/mimrai-org/mimrai?style=social&color=white)](https://github.com/mimrai-org/mimrai/stargazers) | AGPL-3.0 | TypeScript, Bun, Next.js, Supabase | Self-Hosted Supabase / Docker |
-| **[Jotter](#18-jotter)** | [![GitHub_Stars](https://img.shields.io/github/stars/simon123h/Jotter?style=social&color=white)](https://github.com/simon123h/Jotter/stargazers) | MIT | Python, Markdown engine, CLI/GUI | Git-backed repository, local Markdown |
-| **[Alkonost](#19-alkonost)** | [![GitHub_Stars](https://img.shields.io/github/stars/szholobetsky/alkonost?style=social&color=white)](https://github.com/szholobetsky/alkonost/stargazers) | MIT | Python, Markdown/Plain-Text Parser | 100% Local Checklist text file |
+| **[Orkas](#10-orkas)** | [![GitHub_Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social&color=white)](https://github.com/Orkas-AI/Orkas/stargazers) | MIT | Electron, TypeScript | Local project storage |
+| **[Taskwarrior](#11-taskwarrior)** | [![GitHub_Stars](https://img.shields.io/github/stars/GothenburgBitFactory/taskwarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/taskwarrior/stargazers) | MIT | C++, Rust (v3+), CLI | Taskserver / sync-server encrypted sync |
+| **[Vikunja](#12-vikunja)** | [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers) | AGPL-3.0 | Go, Vue 3, SQLite / PostgreSQL / MySQL | Native CalDAV, WebSockets, REST API |
+| **[Planify](#13-planify)** | [![GitHub_Stars](https://img.shields.io/github/stars/alainm23/planify?style=social&color=white)](https://github.com/alainm23/planify/stargazers) | GPL-3.0 | Vala, GTK4, Libadwaita | Todoist REST API, Nextcloud, CalDAV |
+| **[Tasks.org](#14-tasksorg)** | [![GitHub_Stars](https://img.shields.io/github/stars/tasks/tasks?style=social&color=white)](https://github.com/tasks/tasks/stargazers) | GPL-3.0 | Kotlin, Android SDK, Room DB | DAVx⁵ (CalDAV), EteSync, Google Tasks |
+| **[Donetick](#15-donetick)** | [![GitHub_Stars](https://img.shields.io/github/stars/donetick/donetick?style=social&color=white)](https://github.com/donetick/donetick/stargazers) | GPL-3.0 | Go, Vue.js, SQLite | Self-Hosted Docker / Home Assistant Add-on |
+| **[Mindwtr](#16-mindwtr)** | [![GitHub_Stars](https://img.shields.io/github/stars/dongdongbh/Mindwtr?style=social&color=white)](https://github.com/dongdongbh/Mindwtr/stargazers) | GPL-3.0 | Swift, SwiftUI, Apple SDKs | iCloud, WebDAV, Dropbox, Local Folder |
+| **[Nextcloud Tasks](#17-nextcloud-tasks)** | [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/tasks?style=social&color=white)](https://github.com/nextcloud/tasks/stargazers) | AGPL-3.0 | PHP, Vue.js, CalDAV standard | Built-in Nextcloud CalDAV backend |
+| **[Mimrai](#18-mimrai)** | [![GitHub_Stars](https://img.shields.io/github/stars/mimrai-org/mimrai?style=social&color=white)](https://github.com/mimrai-org/mimrai/stargazers) | AGPL-3.0 | TypeScript, Bun, Next.js, Supabase | Self-Hosted Supabase / Docker |
+| **[Jotter](#19-jotter)** | [![GitHub_Stars](https://img.shields.io/github/stars/simon123h/Jotter?style=social&color=white)](https://github.com/simon123h/Jotter/stargazers) | MIT | Python, Markdown engine, CLI/GUI | Git-backed repository, local Markdown |
+| **[Alkonost](#20-alkonost)** | [![GitHub_Stars](https://img.shields.io/github/stars/szholobetsky/alkonost?style=social&color=white)](https://github.com/szholobetsky/alkonost/stargazers) | MIT | Python, Markdown/Plain-Text Parser | 100% Local Checklist text file |
 
 ---
 
@@ -150,61 +151,67 @@ Explore the premier open-source task management, Kanban, and GTD repositories. *
 - **Tech Stack & Deployment**: Node.js CLI, zero server infrastructure required. Stores records in an atomic JSON file in `~/.taskbook`.
 - **Best For**: Developers and sysadmins who work continuously inside terminal sessions.
 
-#### 10. [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) [![GitHub_Stars](https://img.shields.io/github/stars/GothenburgBitFactory/taskwarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/taskwarrior/stargazers)
+#### 10. [Orkas](https://github.com/Orkas-AI/Orkas) [![GitHub_Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social&color=white)](https://github.com/Orkas-AI/Orkas/stargazers)
+- **Overview**: Local-first desktop workspace for keeping project files, context and to-dos alongside an AI team.
+- **Key Capabilities**: Keep project to-dos in context and, when enabled, advance eligible work with configured models and agents.
+- **Tech Stack & Deployment**: Electron and TypeScript. The open-source desktop app runs on macOS and Windows and stores projects locally. Model use may incur provider charges.
+- **Best For**: Individuals and teams that want project tasks to lead to concrete deliverables. See the [official website](https://orkas.ai/?source=gh_tasktodo).
+
+#### 11. [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) [![GitHub_Stars](https://img.shields.io/github/stars/GothenburgBitFactory/taskwarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/taskwarrior/stargazers)
 - **Overview**: The quintessential power-user CLI task manager with decades of development, rich filtering logic, and custom priority heuristics.
 - **Key Capabilities**: Task urgency calculation algorithms, dependency chains (`depends:`), recurring schedules, custom annotations, and encrypted synchronization via Taskserver or sync-server.
 - **Tech Stack & Deployment**: C++ (v2), Rust (v3+). Native packages across all Linux distributions, Homebrew, and Windows Scoop/WSL.
 - **Best For**: Terminal power-users desiring programmable query capabilities and automated urgency ranking.
 
-#### 11. [Vikunja](https://github.com/go-vikunja/vikunja) [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)
+#### 12. [Vikunja](https://github.com/go-vikunja/vikunja) [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)
 - **Overview**: The leading open-source, self-hosted end-to-end task management suite. Crafted by a bootstrapped core team emphasizing data autonomy and zero investor interference.
 - **Key Capabilities**: Four views (List, Kanban, Gantt, and Table) switchable on the fly; subtasks, priorities, labels, reminders, task relations (blocking/blocked by), native CalDAV server, and filter query syntax. Universal importer for Todoist, Trello, TickTick, and Microsoft To-Do.
 - **Tech Stack & Deployment**: High-performance Go API backend, modern Vue 3 frontend. Deploys via Docker with SQLite (single node) or PostgreSQL/MySQL. Managed Vikunja Cloud available at €4/month.
 - **Best For**: Teams and individuals wanting a full-featured, self-hostable alternative to Todoist and Asana with CalDAV synchronization.
 
-#### 12. [Planify](https://github.com/alainm23/planify) [![GitHub_Stars](https://img.shields.io/github/stars/alainm23/planify?style=social&color=white)](https://github.com/alainm23/planify/stargazers)
+#### 13. [Planify](https://github.com/alainm23/planify) [![GitHub_Stars](https://img.shields.io/github/stars/alainm23/planify?style=social&color=white)](https://github.com/alainm23/planify/stargazers)
 - **Overview**: A modern, native GTK4/Libadwaita task manager crafted for the GNOME Linux desktop with first-class cloud synchronization.
 - **Key Capabilities**: Synchronizes natively with Todoist and Nextcloud via CalDAV; supports quick-capture CLI, drag-and-drop reordering, progress tracking, and non-completable note tasks (prefixed with `*`).
 - **Tech Stack & Deployment**: Vala, GTK4, Libadwaita. Distributed via Flatpak on Flathub for all Linux distributions.
 - **Best For**: Linux desktop users seeking native system integration alongside Todoist and Nextcloud synchronization.
 
-#### 13. [Tasks.org](https://github.com/tasks/tasks) [![GitHub_Stars](https://img.shields.io/github/stars/tasks/tasks?style=social&color=white)](https://github.com/tasks/tasks/stargazers)
+#### 14. [Tasks.org](https://github.com/tasks/tasks) [![GitHub_Stars](https://img.shields.io/github/stars/tasks/tasks?style=social&color=white)](https://github.com/tasks/tasks/stargazers)
 - **Overview**: The gold standard for open-source, privacy-first mobile task management on Android (forked and modernized from the Astrid codebase).
 - **Key Capabilities**: Unlimited subtask nesting, location-triggered geofence reminders, Android homescreen widgets, Tasker automation hooks, and Wear OS companion app.
 - **Tech Stack & Deployment**: Kotlin, Android SDK, Room DB. Syncs with Tasks.org Cloud, CalDAV (DAVx⁵, Nextcloud), Google Tasks, Microsoft To Do, or operates 100% offline.
 - **Best For**: Android users demanding local storage control, zero ads, zero tracking, and deep system widget integration.
 
-#### 14. [Donetick](https://github.com/donetick/donetick) [![GitHub_Stars](https://img.shields.io/github/stars/donetick/donetick?style=social&color=white)](https://github.com/donetick/donetick/stargazers)
+#### 15. [Donetick](https://github.com/donetick/donetick) [![GitHub_Stars](https://img.shields.io/github/stars/donetick/donetick?style=social&color=white)](https://github.com/donetick/donetick/stargazers)
 - **Overview**: A modern, self-hostable chore and household task organizer built for multi-user family coordination.
 - **Key Capabilities**: Gamified chore point awards redeemable for custom rewards; rotating auto-assignments based on least-completed tasks, completion-relative repeat intervals, and Home Assistant add-on integration.
 - **Tech Stack & Deployment**: Go backend, Vue.js frontend, SQLite database. Packaged as a Docker container and Home Assistant add-on.
 - **Best For**: Households, roommates, and families coordinating shared responsibilities without corporate tracking.
 
-#### 15. [Mindwtr](https://github.com/dongdongbh/Mindwtr) [![GitHub_Stars](https://img.shields.io/github/stars/dongdongbh/Mindwtr?style=social&color=white)](https://github.com/dongdongbh/Mindwtr/stargazers)
+#### 16. [Mindwtr](https://github.com/dongdongbh/Mindwtr) [![GitHub_Stars](https://img.shields.io/github/stars/dongdongbh/Mindwtr?style=social&color=white)](https://github.com/dongdongbh/Mindwtr/stargazers)
 - **Overview**: An open-source, offline-first GTD application designed for the Apple platform ecosystem (macOS, iOS, watchOS).
 - **Key Capabilities**: Native GTD buckets (Inbox, Next Actions, Waiting For, Someday/Maybe, Projects, Areas, Contexts), weekly review flow, and Markdown notes. Syncs across personal iCloud, WebDAV, Dropbox, or local directory without proprietary servers.
 - **Tech Stack & Deployment**: Swift, SwiftUI. Runs client-side; zero external infrastructure needed.
 - **Best For**: Apple users seeking an open-source, privacy-preserving alternative to Things 3 and OmniFocus.
 
-#### 16. [Nextcloud Tasks](https://github.com/nextcloud/tasks) [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/tasks?style=social&color=white)](https://github.com/nextcloud/tasks/stargazers)
+#### 17. [Nextcloud Tasks](https://github.com/nextcloud/tasks) [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/tasks?style=social&color=white)](https://github.com/nextcloud/tasks/stargazers)
 - **Overview**: The official task management application for the Nextcloud self-hosted productivity ecosystem.
 - **Key Capabilities**: Full CalDAV task synchronization standard (RFC 5545/4791), subtasks, priority weights, category tags, due dates, and seamless interoperability with Android (Tasks.org) and iOS (Reminders via CalDAV).
 - **Tech Stack & Deployment**: PHP, Vue.js. Installed as a 1-click application inside any Nextcloud instance.
 - **Best For**: Users and organizations already running Nextcloud who want centralized calendar and task synchronization.
 
-#### 17. [Mimrai](https://github.com/mimrai-org/mimrai) [![GitHub_Stars](https://img.shields.io/github/stars/mimrai-org/mimrai?style=social&color=white)](https://github.com/mimrai-org/mimrai/stargazers)
+#### 18. [Mimrai](https://github.com/mimrai-org/mimrai) [![GitHub_Stars](https://img.shields.io/github/stars/mimrai-org/mimrai?style=social&color=white)](https://github.com/mimrai-org/mimrai/stargazers)
 - **Overview**: An emerging, lightweight task and issue tracking alternative to Jira, Asana, and Linear built on modern TypeScript primitives.
 - **Key Capabilities**: Real-time collaborative task updates, intuitive card categorization, flexible workspaces, and minimalist user interface.
 - **Tech Stack & Deployment**: Bun, Turborepo, Next.js, Supabase, Tailwind CSS, Shadcn UI.
 - **Best For**: Developers seeking an approachable TypeScript full-stack codebase to customize or self-host.
 
-#### 18. [Jotter](https://github.com/simon123h/Jotter) [![GitHub_Stars](https://img.shields.io/github/stars/simon123h/Jotter?style=social&color=white)](https://github.com/simon123h/Jotter/stargazers)
+#### 19. [Jotter](https://github.com/simon123h/Jotter) [![GitHub_Stars](https://img.shields.io/github/stars/simon123h/Jotter?style=social&color=white)](https://github.com/simon123h/Jotter/stargazers)
 - **Overview**: A local-first, privacy-respecting task management tool that persists all data strictly as human-readable plain-text Markdown files.
 - **Key Capabilities**: Markdown Kanban boards, Eisenhower Matrix view, Git-backed synchronization with granular per-project remotes, Git Time Machine snapshot rollbacks, and Model Context Protocol (MCP) support for AI agent integration.
 - **Tech Stack & Deployment**: Python, standalone executables or `pipx run jotter-app`. Android offline companion available.
 - **Best For**: Obsidian/PKM practitioners and plain-text enthusiasts who want local files combined with AI agent hooks.
 
-#### 19. [Alkonost](https://github.com/szholobetsky/alkonost) [![GitHub_Stars](https://img.shields.io/github/stars/szholobetsky/alkonost?style=social&color=white)](https://github.com/szholobetsky/alkonost/stargazers)
+#### 20. [Alkonost](https://github.com/szholobetsky/alkonost) [![GitHub_Stars](https://img.shields.io/github/stars/szholobetsky/alkonost?style=social&color=white)](https://github.com/szholobetsky/alkonost/stargazers)
 - **Overview**: A zero-configuration local Kanban board engine that stores an entire project's backlog inside a single plain-text checklist file.
 - **Key Capabilities**: Formatted task descriptions with tables, live formulas, and diagrams; board and backlog split views, and 8 built-in themes.
 - **Tech Stack & Deployment**: Python (`pip install alkonost`), runs locally via browser UI. Zero external databases or background daemons.
